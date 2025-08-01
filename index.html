@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Recipe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="navbar">
+        <h2>Recipe Management System</h2>
+    </div>
+
+    <div class="container">
+        <div id ="recipe-container"></div>
+        <div class="form-container">
+        <h1>Recipe List</h1>
+        <form id="recipe-form">
+            <label for="name">Recipe Name:</label>
+            <input type="text" id="name" placeholder="Enter Recipe Name"><br><br>
+
+            <label for="ingredients">Enter Ingredients</label>
+            <input type="text" id="ingredients" placeholder="Enter the Ingredients"><br><br>
+
+            <label for="steps">Preparation Steps:</label>
+            <input type="text" id="steps" placeholder="Enter Preparation Steps"><br><br>
+            <br><br>
+            <button type="submit">Submit</button>
+        </form>
+        <br>
+        <label for="search">Search By Ingredient</label>
+        <input type="text" id="ingredient-filter" placeholder="Enter the ingredients">
+        <br>
+        <button onclick="searchByIngredient()" >Search</button>
+        </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
